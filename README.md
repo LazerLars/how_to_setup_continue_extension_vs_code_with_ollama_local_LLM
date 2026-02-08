@@ -6,7 +6,7 @@ Tutorial in how to setup the continue extension in VS Code with Ollama and a Loc
 ## Download and install Ollama
 ![](resources/img/ollama_download.png)  
 
-Once installed you should see Ollama running in your system tray
+Once installed you should see Ollama running in your system tray.  
 ![](resources/img/ollama_system_tray.jpg)  
 
 You can also check by opening the Ollama Desktop app  
@@ -146,5 +146,11 @@ def sorting_algorithm2(x):
 
 ![](resources/img/autocomplete_example.png)  
 ![](resources/img/autocomplete_example_00.png)  
-![](resource/img/)
 ![](resources/img/continue_chat_code_selected.png)
+
+## HELP
+If you encounter anything which not are acting as expected, then any ai chat would be your friend in need. You could encounter problems with chat saying that your models isn't configured right, or your model dont exist. It can come down to formatting in the config.yaml file, so etc try to paste your config.yaml file to any LLM and see if i can see any issues, it could be as simple as indensation gone wrong :).
+
+Hope this will help you get coding like a fully fuled rocket.  
+
+THANKS CONTINUE For this. 
