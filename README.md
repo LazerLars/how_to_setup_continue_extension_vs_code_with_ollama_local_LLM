@@ -58,7 +58,7 @@ Search for Continue and hit install
 Open config file
 ![](resources/img/continue_configure_00.jpg)  
 Now you should paste this config in. Note the models you assign most be installed in your Ollama, else will it not work.  
-Check that the models names below are matching what you have installed. We use a small model for autocomplete, to incrase speed and a model which also are specialized in "autocomplete". If you want to try others, then use Gemeni, ChatGPT, Claude, CoPilot or whatever "up to date" state of the art online chat model to get new or better suggestions.  
+Check that the models names below are matching what you have installed, use the 'ollama list' in powershell to see your installed models. We use a small model for autocomplete, to incrase speed and a model which also are specialized in "autocomplete". If you want to try others, then use Gemeni, ChatGPT, Claude, CoPilot or whatever "up to date" state of the art online chat model to get new or better suggestions.  
 
 ```YAML
 name: Local Config
